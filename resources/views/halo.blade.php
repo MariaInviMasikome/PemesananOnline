@@ -1,0 +1,1 @@
+<h1>Halo, ini halaman pertama saya di Laravel!</h1>
